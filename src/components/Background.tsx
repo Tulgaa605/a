@@ -15,7 +15,7 @@ const Background = () => {
       {picture.caption}
     </Polaroid>
   ));
-  return <div>{polaroids}</div>;
+  return <div className="polaroid-layer">{polaroids}</div>;
 };
 
 export default Background;

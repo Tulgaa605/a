@@ -16,9 +16,11 @@
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
     <script type="module">
-      import { fairyDustCursor } from 'https://unpkg.com/cursor-effects@latest/dist/esm.js';
-
-      new fairyDustCursor();
+      const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      if (finePointer) {
+        const cursor = await import('https://unpkg.com/cursor-effects@latest/dist/esm.js');
+        new cursor.fairyDustCursor();
+      }
     </script>
   </body>
 </html>

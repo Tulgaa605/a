@@ -21,17 +21,17 @@ const Yes = () => {
   ));
   return (
     <>
-      <div className={`bg-red-950 w-screen flex flex-col justify-center ${isVisible ? 'page-transition-in' : ''}`}>
-        <div className="bg-black pt-14 pb-11 mx-4 md:mx-24 md:my-20 my-10 rounded-3xl shadow-2xl opacity-70 shadow-red-600">
-          <div>
-            <h1 className="text-slate-100 md:text-5xl text-3xl text-center red-shadow">
+      <div className={`yes-page bg-red-950 w-full flex flex-col justify-center ${isVisible ? 'page-transition-in' : ''}`}>
+        <div className="yes-card bg-black rounded-3xl shadow-2xl opacity-70 shadow-red-600">
+          <div className="yes-intro">
+            <h1 className="text-slate-100 text-center red-shadow yes-title">
               Happy Birthday Emii!🎉🎂
             </h1>
-            <p className="text-slate-100 text-center mt-10 text-2xl ">
+            <p className="text-slate-100 text-center yes-subtitle">
               May all the most beautiful things in life be meant only for you💫
             </p>
           </div>
-          <div className="envelopes-container flex justify-center flex-col xl:flex-row gap-10">
+          <div className="envelopes-container flex justify-center flex-col xl:flex-row">
             {envelopes}
           </div>
         </div>
